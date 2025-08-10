@@ -60,9 +60,6 @@ a:hover{
     text-align: center;
     flex-wrap: wrap;
 }
-.Art_wrapper:hover:before{
-    content: "🔔";
-}
 .Art_card{
     margin-top: 200px;
     background-color: #f1d5b7;
